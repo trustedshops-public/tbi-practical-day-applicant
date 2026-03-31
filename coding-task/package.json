@@ -1,0 +1,19 @@
+{
+  "name": "trust-signal-badge-api",
+  "version": "1.0.0",
+  "description": "Practical day coding task — Trust Signal Badge API",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.149",
+    "@types/node": "^22.15.3",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.2"
+  },
+  "dependencies": {
+    "@aws-sdk/client-cloudfront": "^3.782.0"
+  }
+}
